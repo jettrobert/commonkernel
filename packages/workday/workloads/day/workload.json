@@ -1,0 +1,12 @@
+{
+  "name": "day",
+  "description": "A generic workday coordination and report example.",
+  "items": [
+    "today"
+  ],
+  "item_file": "notes/{item}.md",
+  "shared_files": [
+    "README.md"
+  ],
+  "task": "Read README.md. Summarize the tasks provided in board and feedback, ask for missing context, and propose next actions for the operator. Do not assume access to any organization or service. Record the result on board and finish with a short summary."
+}

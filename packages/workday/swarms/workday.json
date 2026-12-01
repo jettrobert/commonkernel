@@ -1,0 +1,24 @@
+{
+  "name": "Workday",
+  "description": "A generic workday coordinator example. Review and configure model, tools, knowledge and budgets before use.",
+  "run_args": [
+    "--key",
+    "@model",
+    "--approve",
+    "you",
+    "--workload",
+    "workday/day",
+    "--agents",
+    "1",
+    "--max-turns",
+    "4",
+    "--cap-usd",
+    "0.50",
+    "--surface",
+    "board@project",
+    "--surface",
+    "feedback@project",
+    "--deliverable",
+    "board"
+  ]
+}

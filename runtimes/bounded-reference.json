@@ -1,0 +1,60 @@
+{
+  "schema": "commonkernel.runtime/v1",
+  "name": "bounded-reference",
+  "slots": {
+    "context_assembly": {
+      "value": "ck-agent.history+cortex",
+      "state": "free"
+    },
+    "control_hooks": {
+      "value": "commonkernel.approvals",
+      "state": "free"
+    },
+    "engine": {
+      "value": "ck-agent",
+      "state": "fixed"
+    },
+    "ingress": {
+      "value": "commonkernel.run",
+      "state": "fixed"
+    },
+    "instrumentation": {
+      "value": "commonkernel.events+strace",
+      "state": "fixed"
+    },
+    "model_client": {
+      "value": "anthropic.messages",
+      "state": "free"
+    },
+    "placement": {
+      "value": "docker.local",
+      "state": "fixed"
+    },
+    "run_policy": {
+      "value": "commonkernel.limits",
+      "state": "free"
+    },
+    "state": {
+      "value": "commonkernel.sqlite+surfaces",
+      "state": "free"
+    },
+    "tool_routing": {
+      "value": "commonkernel.proxy",
+      "state": "free"
+    }
+  },
+  "granules": {
+    "model": null,
+    "upstream": "https://api.deepseek.com/anthropic",
+    "max_turns": 4,
+    "cap_usd": "0.5",
+    "budget_usd": null,
+    "shell": false,
+    "messages": false,
+    "knowledge": null,
+    "tools": [],
+    "approve": "you",
+    "surfaces": [],
+    "spawn": 0
+  }
+}

@@ -1,0 +1,29 @@
+[package]
+name = "commonkernel"
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+description = "An execution and observation core for composable agent harnesses"
+repository = "https://github.com/jettrobert/commonkernel"
+homepage = "https://commonkernel.dev"
+readme = "README.md"
+
+[dependencies]
+anyhow = "1.0.104"
+chrono = "0.4.42"
+libc = "0.2"
+ratatui = { version = "0.30.2", features = ["unstable-rendered-line-info"] }
+regex = "1.13.1"
+rusqlite = { version = "0.40.2", features = ["bundled"] }
+rustls = { version = "0.23.46", default-features = false, features = ["ring", "std", "tls12", "logging"] }
+serde = { version = "1.0.229", features = ["derive"] }
+serde_json = { version = "1.0.154", features = ["preserve_order"] }
+sha2 = "0.11.1"
+tokenizers = { version = "0.22", default-features = false, features = ["fancy-regex"] }
+unicode-width = "0.2.2"
+webpki-roots = "1.0.10"
+x509-parser = "0.18.1"
+
+[dev-dependencies]
+insta = "1.49.0"
+tempfile = "3.27.0"

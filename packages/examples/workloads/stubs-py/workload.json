@@ -1,0 +1,45 @@
+{
+  "name": "stubs-py",
+  "description": "Implement 20 small, independent Python functions. Each is a stub with a docstring in stubs/<name>.py and has its own tests in tests/test_<name>.py.",
+  "items": [
+    "binary_search",
+    "caesar_cipher",
+    "camel_to_snake",
+    "chunk",
+    "dedupe_preserve_order",
+    "flatten",
+    "format_bytes",
+    "int_to_roman",
+    "is_balanced",
+    "is_valid_isbn10",
+    "longest_common_prefix",
+    "median",
+    "merge_intervals",
+    "parse_duration",
+    "roman_to_int",
+    "rotate_matrix",
+    "run_length_decode",
+    "run_length_encode",
+    "slugify",
+    "word_frequencies"
+  ],
+  "item_file": "stubs/{item}.py",
+  "item_test": "tests/test_{item}.py",
+  "shared_files": [
+    "README.md",
+    "stubs/__init__.py",
+    "tests/__init__.py"
+  ],
+  "task": "Implement these Python functions so their tests pass, one at a time: read stubs/<name>.py, then write the whole file back with the function implemented (keep the signature and docstring). Tests are in tests/test_<name>.py. Functions: {items}. When all are done, reply with a one-line summary.",
+  "check": [
+    "python3",
+    "-m",
+    "unittest",
+    "discover",
+    "-s",
+    "tests",
+    "-t",
+    ".",
+    "-v"
+  ]
+}

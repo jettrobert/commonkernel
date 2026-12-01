@@ -1,0 +1,22 @@
+{
+  "comment": "Local rules on top of the vendored genai-prices data, for gaps upstream documents but can't express. Each rule is named in every cost breakdown it changes. Whether to propose them upstream is Robert's call.",
+  "rules": [
+    {
+      "kind": "weekdays_only_windows",
+      "provider": "deepseek",
+      "from": "2026-08-23",
+      "why": "DeepSeek bills off-peak all day on Saturdays and Sundays; genai-prices has no day-of-week condition, so its peak windows also match at weekends (an upper bound). The peak windows (01:00-04:00, 06:00-10:00 UTC) fall on the same calendar day in Beijing time, so the UTC weekday is the Beijing weekday.",
+      "source": "https://api-docs.deepseek.com/quick_start/pricing/ (fetched 2026-10-23)",
+      "upstream_issue": "https://github.com/pydantic/genai-prices/issues/582"
+    },
+    {
+      "kind": "billed_as",
+      "provider": "deepseek",
+      "model": "deepseek-v4-flash",
+      "from": "2026-09-10",
+      "billed_as": "deepseek-flash",
+      "why": "deepseek-v4-flash is a retired name: since 2026-09-10 its requests are served by DeepSeek-V4.1-Flash-1017 and billed at the Flash price.",
+      "source": "https://api-docs.deepseek.com/updates (fetched 2026-10-23)"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Stubs, shuffle",
+  "description": "20 Python stubs, 3 agents, split shuffle.",
+  "run_args": [
+    "--key",
+    "@model",
+    "--agents",
+    "3",
+    "--workload",
+    "examples/stubs-py",
+    "--split",
+    "shuffle"
+  ]
+}

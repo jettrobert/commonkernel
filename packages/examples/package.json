@@ -1,0 +1,10 @@
+{
+  "name": "examples",
+  "version": "0.1.0",
+  "description": "Small example workloads for trying commonkernel: stubs-py (implement 20 Python functions so their tests pass).",
+  "needs": {
+    "keys": {
+      "model": "a DeepSeek API key (the reference agent's model)"
+    }
+  }
+}

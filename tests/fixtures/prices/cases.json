@@ -1,0 +1,18 @@
+{
+  "comment": "Usages priced by both our Rust resolver and genai-prices' Python calc_price (scripts/price-oracle.py writes oracle.json). Token counts are in Anthropic-format categories: input excludes cached tokens. `local_rule` marks cases where our overlay intentionally differs from upstream.",
+  "cases": [
+    {"name": "run-20261023-090446 (Fri 09:04 UTC, peak)", "url": "https://api.deepseek.com/anthropic/v1/messages", "model": "deepseek-v4-flash", "at": "2026-10-23T09:04:47.386612Z", "input": 36, "cache_read": 0, "cache_write": 0, "output": 120},
+    {"name": "run-20261023-105633 (Fri 10:56 UTC, off-peak)", "url": "https://api.deepseek.com/anthropic/v1/messages", "model": "deepseek-v4-flash", "at": "2026-10-23T10:56:33.666916Z", "input": 36, "cache_read": 0, "cache_write": 0, "output": 108},
+    {"name": "run-20261023-113941 turn 1", "url": "https://api.deepseek.com/anthropic/v1/messages", "model": "deepseek-v4-flash", "at": "2026-10-23T11:39:42.156061Z", "input": 416, "cache_read": 0, "cache_write": 0, "output": 118},
+    {"name": "run-20261023-113941 turn 2 (cache hit)", "url": "https://api.deepseek.com/anthropic/v1/messages", "model": "deepseek-v4-flash", "at": "2026-10-23T11:39:43.498377Z", "input": 170, "cache_read": 384, "cache_write": 0, "output": 71},
+    {"name": "run-20261023-113941 turn 7", "url": "https://api.deepseek.com/anthropic/v1/messages", "model": "deepseek-v4-flash", "at": "2026-10-23T11:39:48.295338Z", "input": 224, "cache_read": 768, "cache_write": 0, "output": 54},
+    {"name": "run-20261023-113941 turn 12", "url": "https://api.deepseek.com/anthropic/v1/messages", "model": "deepseek-v4-flash", "at": "2026-10-23T11:39:53.542166Z", "input": 228, "cache_read": 1152, "cache_write": 0, "output": 26},
+    {"name": "Saturday peak window (weekend rule)", "url": "https://api.deepseek.com/anthropic/v1/messages", "model": "deepseek-v4-flash", "at": "2026-10-24T07:00:00Z", "input": 36, "cache_read": 0, "cache_write": 0, "output": 120, "local_rule": true},
+    {"name": "before the V4.1 switch (V4 off-peak)", "url": "https://api.deepseek.com/anthropic/v1/messages", "model": "deepseek-v4-flash", "at": "2026-09-01T12:00:00Z", "input": 1000, "cache_read": 500, "cache_write": 0, "output": 1000},
+    {"name": "flat price era", "url": "https://api.deepseek.com/anthropic/v1/messages", "model": "deepseek-v4-flash", "at": "2026-08-01T12:00:00Z", "input": 1000, "cache_read": 500, "cache_write": 0, "output": 1000},
+    {"name": "V4 Pro, peak, cache hit", "url": "https://api.deepseek.com/anthropic/v1/messages", "model": "deepseek-v4-pro", "at": "2026-10-21T02:30:00Z", "input": 5000, "cache_read": 20000, "cache_write": 0, "output": 3000},
+    {"name": "deepseek-flash by its current name, window end (exclusive)", "url": "https://api.deepseek.com/anthropic/v1/messages", "model": "deepseek-flash", "at": "2026-10-22T04:00:00Z", "input": 100, "cache_read": 0, "cache_write": 0, "output": 100},
+    {"name": "Anthropic Haiku 4.5 with cache writes", "url": "https://api.anthropic.com/v1/messages", "model": "claude-haiku-4-5", "at": "2026-10-23T12:00:00Z", "input": 1200, "cache_read": 30000, "cache_write": 4000, "output": 800},
+    {"name": "Anthropic Sonnet 4.5 above the 200k tier", "url": "https://api.anthropic.com/v1/messages", "model": "claude-sonnet-4-5", "at": "2026-10-23T12:00:00Z", "input": 10000, "cache_read": 195000, "cache_write": 1000, "output": 2000}
+  ]
+}

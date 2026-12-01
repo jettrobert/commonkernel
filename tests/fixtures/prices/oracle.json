@@ -1,0 +1,84 @@
+{
+  "genai_prices_version": "0.1.13",
+  "data_commit": "3c7d3751f8c80dbcaf6e9fdb2a7459fd5d882f7e",
+  "results": [
+    {
+      "name": "run-20261023-090446 (Fri 09:04 UTC, peak)",
+      "total_price": "0.0001548",
+      "pusd": 154800000,
+      "model": "deepseek-v4-flash"
+    },
+    {
+      "name": "run-20261023-105633 (Fri 10:56 UTC, off-peak)",
+      "total_price": "0.0000702",
+      "pusd": 70200000,
+      "model": "deepseek-v4-flash"
+    },
+    {
+      "name": "run-20261023-113941 turn 1",
+      "total_price": "0.0001332",
+      "pusd": 133200000,
+      "model": "deepseek-v4-flash"
+    },
+    {
+      "name": "run-20261023-113941 turn 2 (cache hit)",
+      "total_price": "0.000069252",
+      "pusd": 69252000,
+      "model": "deepseek-v4-flash"
+    },
+    {
+      "name": "run-20261023-113941 turn 7",
+      "total_price": "0.000068304",
+      "pusd": 68304000,
+      "model": "deepseek-v4-flash"
+    },
+    {
+      "name": "run-20261023-113941 turn 12",
+      "total_price": "0.000053256",
+      "pusd": 53256000,
+      "model": "deepseek-v4-flash"
+    },
+    {
+      "name": "Saturday peak window (weekend rule)",
+      "total_price": "0.0001548",
+      "pusd": 154800000,
+      "model": "deepseek-v4-flash"
+    },
+    {
+      "name": "before the V4.1 switch (V4 off-peak)",
+      "total_price": "0.0008835",
+      "pusd": 883500000,
+      "model": "deepseek-v4-flash"
+    },
+    {
+      "name": "flat price era",
+      "total_price": "0.0004214",
+      "pusd": 421400000,
+      "model": "deepseek-v4-flash"
+    },
+    {
+      "name": "V4 Pro, peak, cache hit",
+      "total_price": "0.01936",
+      "pusd": 19360000000,
+      "model": "deepseek-v4-pro"
+    },
+    {
+      "name": "deepseek-flash by its current name, window end (exclusive)",
+      "total_price": "0.000075",
+      "pusd": 75000000,
+      "model": "deepseek-flash"
+    },
+    {
+      "name": "Anthropic Haiku 4.5 with cache writes",
+      "total_price": "0.0132",
+      "pusd": 13200000000,
+      "model": "claude-haiku-4-5"
+    },
+    {
+      "name": "Anthropic Sonnet 4.5 above the 200k tier",
+      "total_price": "0.2295",
+      "pusd": 229500000000,
+      "model": "claude-sonnet-4-5"
+    }
+  ]
+}

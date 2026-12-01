@@ -1,0 +1,12 @@
+[package]
+name = "ck-agent"
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+description = "Reference agent for commonkernel M2: a while loop, one file tool, no other policies."
+
+[dependencies]
+serde_json = "1.0.154"
+
+[profile.release]
+strip = true

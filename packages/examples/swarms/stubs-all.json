@@ -1,0 +1,14 @@
+{
+  "name": "Stubs, all",
+  "description": "20 Python stubs, 3 agents, split all.",
+  "run_args": [
+    "--key",
+    "@model",
+    "--agents",
+    "3",
+    "--workload",
+    "examples/stubs-py",
+    "--split",
+    "all"
+  ]
+}
