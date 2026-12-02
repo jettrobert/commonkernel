@@ -1,3 +1,5 @@
+<img src="docs/images/common-kernel-mark.png" alt="Common Kernel logo" width="96" height="96" />
+
 # Common Kernel
 
 **An open source Rust execution and observation core for composable agent harnesses.**
