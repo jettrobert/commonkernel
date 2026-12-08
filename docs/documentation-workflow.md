@@ -9,6 +9,22 @@ repository remains the versioned documentation source. A site is only considered
 connected after Git Sync has imported the selected revision and its pages have
 been checked in the published site.
 
+## Understanding is part of the contribution
+
+For Glia development, Robert must understand what is being built. Explain each
+new capability and a concrete example before implementation, and discuss material
+design choices as they arise. The PR is the central, lasting explanation: lead
+with the problem, walk through one execution, explain the tradeoffs and link the
+relevant code and evidence. Define unfamiliar terms as they become necessary.
+
+Keep the change small enough to follow. Do not make the reviewer reconstruct its
+purpose from a diff or private agent conversation. State the actual decision
+requested. When an explanation is unclear, improve it; this is not a quiz for the
+reviewer. Test results, independent technical review and Robert's understanding
+are separate review states. Only Robert can confirm his understanding. Material
+design revisions reopen that discussion. These are this development project's
+chosen contribution rules, not compulsory language semantics for every Glia user.
+
 ## Code and documentation changes
 
 1. Update the relevant guide and examples with the implementation.

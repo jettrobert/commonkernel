@@ -30,7 +30,7 @@ Bindings identify resources, and the selected host defines their behavior.
 
 The private development build supports named functions, typed Boolean/integer/
 string values, local variables and blocks, checked integer addition, primitive
-equality, `if`/`else`, `Result`, `?`, exhaustive Result matching and injected host
+equality, `if`/`else`, `Result`, `?`, exhaustive Result matching, named typed records and injected host
 interfaces. Its local CLI provides checking, execution and structured errors.
 
 For example, the development fixture can handle a denied operation in Glia:
@@ -49,11 +49,12 @@ fn main(echo: Echo) -> String {
 Both arms are checked before execution; only the matching arm runs. This example
 executes in the private development build. There is no public Glia installation
 command or released package yet. See the [development report](../development/2026-12-08-interpreter.md)
-for verification and limitations.
+for the earlier stage, and the [records walkthrough](../development/2026-12-08-records.md)
+for the latest increment, verification and design decisions.
 
 ## What remains
 
-Structured data, reusable source modules, closures, explicit continuation state,
+Reusable source modules, closures, explicit continuation state,
 durable execution, agent compositions, live model adapters, hosted evaluation,
 communication and an autonomous contribution publisher remain ahead. The local
 interpreter is not the completed Glia 0 system.

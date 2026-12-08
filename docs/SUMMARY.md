@@ -5,4 +5,5 @@
 * [Roadmap](roadmap.md)
 * [Glia: the direction](glia/README.md)
 * [Development journal: the interpreter](development/2026-12-08-interpreter.md)
+* [Development journal: records](development/2026-12-08-records.md)
 * [Documentation workflow](documentation-workflow.md)

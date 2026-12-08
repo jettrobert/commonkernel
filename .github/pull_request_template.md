@@ -1,15 +1,32 @@
-## Problem and resulting behavior
+## What this changes, in plain English
 
-Describe the concrete problem and what changes for a user or contributor.
+Describe the concrete problem and resulting behavior. Introduce unfamiliar terms.
+For a Glia capability, explain the proposal before building it; this PR records
+and completes that discussion, rather than introducing a hidden design decision.
 
-## Documentation
+## Follow one example
 
-Link the updated guide/examples and `docs/changes/` record for implementation
-changes. If existing docs already describe a correction, explain why. Development
-reports should label private evidence and distinguish plans from verified results.
+Show a small before/after or runnable example. Walk through the input, the data
+and control flow, and the output. Link the relevant code as part of the explanation.
+For reports about private work, label commands/evidence that are not publicly
+reproducible. Do not require access to private conversations or agent traces.
 
-## Verification and limits
+## Why this design
 
-State the checks actually run and their outcomes. Include compatibility limits,
-known failures and any work that remains. Do not treat PR submission as a merge
-or a successful documentation publication.
+Explain the important choices, alternatives considered, tradeoffs and what this
+does not implement. Identify anything the maintainer still needs to decide.
+
+## Evidence and documentation
+
+Link guides/examples and the `docs/changes/` record for implementation changes.
+State the checks actually run, their outcomes and limits. Explain existing doc
+coverage if this restores already documented behavior. Distinguish proposed,
+implemented, verified, merged and published states.
+
+## Understanding review
+
+State the decision requested from the maintainer. For Glia development, Robert's
+understanding is an acceptance criterion. Leave it pending until Robert confirms;
+an agent or a passing check cannot mark it complete. Material design revisions
+need renewed explanation. Improve unclear explanations rather than testing the
+reviewer's vocabulary. Record technical checks separately from this review.

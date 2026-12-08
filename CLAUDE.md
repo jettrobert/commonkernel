@@ -14,6 +14,11 @@ Read README.md, docs/runtime-spec.md and web/README.md for the implemented bound
 - Preserve compatibility with older recordings when extending event payloads.
 - Runtime specs currently configure ck-agent on local Docker. Do not claim arbitrary
   component replacement or cross-engine conformance.
+- Center contributions on maintainer understanding: a plain-English problem,
+  a small execution walkthrough, design choices, alternatives and a clear decision.
+  For Glia work, explain new capabilities before implementation and keep Robert
+  informed as choices change. Only Robert can confirm his understanding; an agent
+  or successful checks cannot infer it. Material design revisions reopen review.
 - Submit changes through pull requests. A maintainer reviews and merges them.
 
 ## Checks
