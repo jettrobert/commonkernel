@@ -29,3 +29,16 @@ Python 3 is needed for workload checks. Network tests use local fake upstream se
 Do not run a live model, connect business tools, or spend API credits as a side effect
 of ordinary checks. Build changes to agent/ and web/ are embedded in the host binary;
 rebuild/reinstall to use them. Packages are installed separately.
+
+## Documentation
+
+Document every delivered capability or changed behavior with usage, limits and
+verification. Keep a changed `docs/changes/*.json` record for implementation
+changes; explain existing coverage when restoring already documented behavior.
+Run `python3 scripts/check-docs.py` and
+`python3 -m unittest discover -s tests/docs -p 'test_*.py'`. Review prose accuracy
+and the complete public diff; automated checks are partial.
+
+Selected public reports may describe private agent outputs and experiments. Label
+private evidence as reported and distinguish planned, implemented and verified
+behavior. Do not publish private history, credentials or raw operational traces.

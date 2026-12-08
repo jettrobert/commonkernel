@@ -48,3 +48,16 @@ Example packages are installed separately.
 
 Contributions are made under this repository's MIT license. No contributor
 license agreement is required.
+
+## Documentation
+
+Every delivered capability or changed behavior includes documentation of usage,
+limits and verification. Keep implementation, tests and docs in the same PR.
+Add a `docs/changes/<change>.json` record for implementation changes, or explain
+why existing documentation already covers a correction. See the
+[documentation workflow](docs/documentation-workflow.md) for the record format,
+GitBook setup, public development reports and the limits of automated checks.
+
+Run `python3 scripts/check-docs.py` and
+`python3 -m unittest discover -s tests/docs -p 'test_*.py'`. For committed changes,
+use `python3 scripts/check-docs.py --base <base-commit>` to check change coverage.

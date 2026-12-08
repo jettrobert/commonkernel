@@ -1,0 +1,6 @@
+{
+  "behavior": "Validate documentation file links, navigation, marked fixture examples, selected private-material patterns and documentation records for committed implementation changes.",
+  "files": ["scripts/check-docs.py"],
+  "docs": ["docs/documentation-workflow.md"],
+  "verification": "Five offline tests cover missing and escaping links, stale examples, public machine paths, missing/stale change records and unchanged documentation without a coverage explanation."
+}
