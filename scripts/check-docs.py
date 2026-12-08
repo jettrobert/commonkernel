@@ -48,7 +48,7 @@ def check(root, base=None):
                 continue
             local_file(parts.path, page.parent, allow_external=True)
         for fixture, code in re.findall(
-            r"<!-- fixture: ([^\n]+) -->\s*```glia\n(.*?)```", text, flags=re.S
+            r"<!-- fixture: ([^\n]+) -->\s*```(?:gila|glia)\n(.*?)```", text, flags=re.S
         ):
             target = local_file(fixture.strip(), root)
             if target and target.read_text().strip() != code.strip():

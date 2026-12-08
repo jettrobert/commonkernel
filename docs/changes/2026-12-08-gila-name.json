@@ -1,0 +1,12 @@
+{
+  "behavior": "Use Gila as the current language name and recognize Gila code fences in documentation checks, retaining historical Glia fences and reports.",
+  "files": [
+    "scripts/check-docs.py"
+  ],
+  "docs": [
+    "docs/glia/README.md",
+    "docs/documentation-workflow.md",
+    "docs/development/2026-12-08-gila-coding.md"
+  ],
+  "verification": "Public documentation tests and page/link checks are run on the exported report. No public runtime implementation is changed."
+}

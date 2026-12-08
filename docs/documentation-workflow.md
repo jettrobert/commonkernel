@@ -9,6 +9,22 @@ repository remains the versioned documentation source. A site is only considered
 connected after Git Sync has imported the selected revision and its pages have
 been checked in the published site.
 
+## Understanding is part of the contribution
+
+For Gila development, Robert must understand what is being built. Explain each
+new capability and a concrete example before implementation, and discuss material
+design choices as they arise. The PR is the central, lasting explanation: lead
+with the problem, walk through one execution, explain the tradeoffs and link the
+relevant code and evidence. Define unfamiliar terms as they become necessary.
+
+Keep the change small enough to follow. Do not make the reviewer reconstruct its
+purpose from a diff or private agent conversation. State the actual decision
+requested. When an explanation is unclear, improve it; this is not a quiz for the
+reviewer. Test results, independent technical review and Robert's understanding
+are separate review states. Only Robert can confirm his understanding. Material
+design revisions reopen that discussion. These are this development project's
+chosen contribution rules, not compulsory language semantics for every Gila user.
+
 ## Code and documentation changes
 
 1. Update the relevant guide and examples with the implementation.
@@ -47,7 +63,7 @@ program and runtime-configuration files. Extend them when adding a new surface.
 
 The checker verifies local file links, navigation, exact marked fixture examples,
 and documentation change records. A marked example uses a repository-relative
-`<!-- fixture: path/to/example.glia -->` followed by a `glia` code fence. Fixture
+`<!-- fixture: path/to/example.gila -->` followed by a `gila` code fence. Fixture
 execution belongs to the relevant implementation tests.
 
 It also flags some recognizable private material in public pages. These are
@@ -84,7 +100,7 @@ For a new GitBook site:
 5. Choose **GitHub → GitBook** for the initial import into the new, empty space.
    Inspect existing content before using this direction on an existing space.
 6. Enable PR previews if the GitHub app permissions permit them. Check the home
-   page, runtime guide, Glia page and development report after sync.
+   page, runtime guide, Gila page and development report after sync.
 7. Publish the site and record its actual URL and synced revision. Until then,
    do not describe the configuration files as a live documentation site.
 
