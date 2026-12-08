@@ -18,6 +18,9 @@ implementation. They do not yet provide arbitrary engine replacement.
 
 ## Follow the language work
 
+**New here? Read [Start here: what we are building with Gila](glia/start-here.md).**
+
+
 [Gila](glia/README.md) is an experimental language for expressing configurable
 execution and agent harness behavior. Its development system is separate from
 the public core. The [development journal](development/2026-12-08-interpreter.md)
