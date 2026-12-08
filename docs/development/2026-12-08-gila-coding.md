@@ -165,5 +165,16 @@ slice introduced no new language grammar.
 
 Robert chose patch-and-repair. The implementation filled in these boundaries and
 settings, which were not each individually agreed. This report exposes those
-choices for discussion. Passing tests and writing this explanation do not certify
-maintainer understanding. Architecture and publication review remain pending.
+choices for discussion. After the walkthrough, Robert accepted the current
+arrangement for now, with the direction that agents build their own Gila adapters.
+
+The intended bootstrap path is to move actual provider translation into Gila,
+while retaining replaceable host operations for transport and credential injection.
+An adapter that delegates all its behavior to Python would not establish that
+migration. Agent contributions should identify the language capabilities actually
+needed, explain them before implementation, and include contract checks, a binding
+example and documentation. A subsequent harness run must use the new adapter.
+
+This is the accepted development direction, not completed agent work. No live
+candidate has yet passed, and future language additions still need their own
+walkthrough. Publication review remains pending.
