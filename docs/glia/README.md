@@ -12,6 +12,9 @@ computation continues. A familiar agent loop is one possible program. A pool of
 agents, a session exploring many continuations, or a mixture should also be
 expressible. A fixed number of agents is not a language primitive.
 
+The [roadmapping guide](roadmapping.md) explains how a saved direction and an
+ordinary Gila selection policy can guide a development composition.
+
 ## Mechanisms and choices
 
 A model provider is a binding, not the identity of a harness. Hosting, evaluation,
