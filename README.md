@@ -15,7 +15,8 @@ Docker execution and the `ck-agent` reference loop. It is an early research
 prototype, released under the **MIT license**. Contributions are welcome.
 
 [Project website](https://commonkernel.dev) · [Runtime specification](docs/runtime-spec.md) ·
-[Contributing](CONTRIBUTING.md) · [Roadmap](docs/roadmap.md)
+[Contributing](CONTRIBUTING.md) · [Roadmap](docs/roadmap.md) ·
+[Documentation and development journal](docs/README.md)
 
 ![Terminal viewer showing synthetic agent runs](docs/images/swarm-view.png)
 

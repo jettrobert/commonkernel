@@ -1,0 +1,24 @@
+{
+  "pages": [
+    "docs/**/*.md"
+  ],
+  "navigation": "docs/SUMMARY.md",
+  "public": true,
+  "implementation": [
+    "src/*.rs",
+    "src/**/*.rs",
+    "agent/src/*.rs",
+    "agent/src/**/*.rs",
+    "programs/*",
+    "programs/**/*",
+    "web/*.html",
+    "web/*.js",
+    "web/*.css",
+    "web/**/*.js",
+    "web/**/*.css",
+    "runtimes/*.json",
+    "Cargo.toml",
+    "agent/Cargo.toml",
+    "scripts/*.py"
+  ]
+}
