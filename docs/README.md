@@ -18,7 +18,7 @@ implementation. They do not yet provide arbitrary engine replacement.
 
 ## Follow the language work
 
-[Glia](glia/README.md) is an experimental language for expressing configurable
+[Gila](glia/README.md) is an experimental language for expressing configurable
 execution and agent harness behavior. Its development system is separate from
 the public core. The [development journal](development/2026-12-08-interpreter.md)
 publishes selected results, design choices, limits and next steps from that work.
