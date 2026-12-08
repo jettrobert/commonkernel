@@ -38,8 +38,8 @@ class DocumentationChecks(unittest.TestCase):
         self.assertTrue(any("leaves documentation" in e for e in errors))
 
     def test_stale_fixture_examples_fail(self):
-        self.write("example.glia", "fn main() -> Int { 1 }\n")
-        self.write("docs/README.md", "<!-- fixture: example.glia -->\n```glia\nfn main() -> Int { 2 }\n```\n")
+        self.write("example.gila", "fn main() -> Int { 1 }\n")
+        self.write("docs/README.md", "<!-- fixture: example.gila -->\n```gila\nfn main() -> Int { 2 }\n```\n")
         self.assertTrue(any("example differs" in e for e in checker.check(self.root)[0]))
 
     def test_public_pages_reject_machine_paths(self):

@@ -1,7 +1,7 @@
 ## What this changes, in plain English
 
 Describe the concrete problem and resulting behavior. Introduce unfamiliar terms.
-For a Glia capability, explain the proposal before building it; this PR records
+For a Gila capability, explain the proposal before building it; this PR records
 and completes that discussion, rather than introducing a hidden design decision.
 
 ## Follow one example
@@ -25,7 +25,7 @@ implemented, verified, merged and published states.
 
 ## Understanding review
 
-State the decision requested from the maintainer. For Glia development, Robert's
+State the decision requested from the maintainer. For Gila development, Robert's
 understanding is an acceptance criterion. Leave it pending until Robert confirms;
 an agent or a passing check cannot mark it complete. Material design revisions
 need renewed explanation. Improve unclear explanations rather than testing the
