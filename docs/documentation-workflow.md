@@ -70,15 +70,17 @@ readers understand the work. Each report goes through the same public PR review.
 
 ## Connect GitBook
 
-For a new GitBook space:
+For a new GitBook site:
 
 1. Sign in to GitBook and create or select the Common Kernel documentation space.
 2. Connect the GitBook GitHub app to **only `jettrobert/commonkernel`**.
 3. Select this repository and the `main` branch after the setup PR is merged.
-4. For space-level sync, leave the project directory at the repository root.
-   The root `.gitbook.yaml` selects `docs/`, `README.md` and `SUMMARY.md`.
-   With site-wide sync, map this space to the repository root so the same
-   configuration applies.
+4. Leave the project directory at the repository root. Site-wide sync reads
+   `gitbook-docs.yaml`: one default Documentation space mapped to the repository
+   root. Its stable key preserves the space identity; do not rename it to change
+   a display label. The root `.gitbook.yaml` selects `docs/`, `README.md` and
+   `SUMMARY.md`. Recheck the site file in GitBook before starting sync.
+   Space-level sync uses `.gitbook.yaml` directly.
 5. Choose **GitHub → GitBook** for the initial import into the new, empty space.
    Inspect existing content before using this direction on an existing space.
 6. Enable PR previews if the GitHub app permissions permit them. Check the home

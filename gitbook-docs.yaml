@@ -1,0 +1,12 @@
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+site:
+  title: Common Kernel Docs
+  structure:
+    - type: space
+      key: common-kernel-docs
+      title: Documentation
+      path: docs
+      default: true
+      content:
+        directory: ./
+        language: en
