@@ -50,7 +50,9 @@ Both arms are checked before execution; only the matching arm runs. This example
 executes in the private development build. There is no public Glia installation
 command or released package yet. See the [development report](../development/2026-12-08-interpreter.md)
 for the earlier stage, and the [records walkthrough](../development/2026-12-08-records.md)
-for the latest increment, verification and design decisions.
+for that language increment and its design decisions. The [remote execution report](../development/2026-12-08-modal.md)
+records the subsequent fake-tool Modal deployment: thirteen remote cases matched
+local execution without adding a language feature.
 
 ## What remains
 
