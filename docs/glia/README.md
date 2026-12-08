@@ -2,7 +2,7 @@
 
 New to the project? Read [Start here: what we are building with Gila](start-here.md) first.
 
-Gila (formerly Glia) is an experimental, Rust-like language for expressing the machinery of an
+Gila is an experimental, Rust-like language for expressing the machinery of an
 agent harness as code. Its first implementation is a small interpreter written
 in Rust. The language and its semantics are still being developed.
 

@@ -16,7 +16,7 @@ adopted into the interpreter.
 | Name | What it is | What it does in this experiment |
 | --- | --- | --- |
 | **Common Kernel** | The public open-source project. | Receives selected contributions and readable development reports through PRs. |
-| **Gila** | The experimental language, formerly called Glia. | Expresses the coding workflow: request a proposal, check it, repair it or stop. |
+| **Gila** | The experimental language. | Expresses the coding workflow: request a proposal, check it, repair it or stop. |
 | **Rust interpreter** | The program that reads and executes Gila source. | Checks the Gila program's types, then runs its instructions. |
 | **Python host** | The current implementation of the operations supplied to Gila. | Assembles context, calls the model, handles workspaces and runs checks. |
 | **DeepSeek** | The model currently connected to this coding workflow. | Proposes changes to source code, tests and documentation. |
