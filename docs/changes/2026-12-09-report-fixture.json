@@ -1,0 +1,11 @@
+{
+  "behavior": "The daily-report UI test keeps its fixture events on the queried local day, including CI runs shortly after midnight. Production report behavior is unchanged.",
+  "files": [
+    "tests/shell.rs"
+  ],
+  "docs": [
+    "packages/workday/workloads/day/README.md"
+  ],
+  "existing_docs_reason": "The existing workload guide describes daily report behavior; this correction makes test timestamps conform to it. The fixture comment and PR explain the midnight failure.",
+  "verification": "The report-screen regression passes locally and with TZ=UTC, matching the timezone of the observed midnight CI failure. Formatting and documentation checks pass. Full repository CI runs on the updated PR."
+}
