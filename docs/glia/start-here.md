@@ -5,8 +5,8 @@ one small agent in that language, so that it can eventually help build the langu
 itself. Those are two separate pieces of work, and keeping them separate makes the
 project much easier to follow.
 
-**Today's objective is modest: have a Gila-controlled coding agent improve one
-Gila error message, with working tests and documentation.** The latest pilot produced one model-written candidate that passed the selected
+**The first coding objective was to improve one Gila error message, with working
+tests and documentation.** The latest pilot produced one model-written candidate that passed the selected
 checks, including tests and documentation. Five other trials failed. The broader
 autonomous development system does not yet exist; this candidate has not been
 adopted into the interpreter.
@@ -168,3 +168,6 @@ permanent definition of an agent or a fixed swarm structure.
 This page is the conceptual starting point. Journals record what happened;
 implementation reports distinguish what is built from what remains proposed.
 The private code and raw evidence are not available from this public checkout.
+
+[How a goal becomes coding work](planning.md) walks through the first planner,
+task handoff, evaluation bindings and local steering checks.

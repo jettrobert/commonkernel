@@ -1371,14 +1371,24 @@ fn report_screen_shows_a_packages_report_and_takes_its_marks() {
     let tmp = tempfile::tempdir().unwrap();
     let path = tmp.path().join("log.sqlite");
     let log = SqliteLog::open(&path).unwrap();
-    let today = commonkernel::report::today();
-    let now = commonkernel::recorder::now_wall_ns();
+    let local_now = chrono::Local::now();
+    let today = local_now.date_naive();
+    // Keep fixture events on the queried local day, even when CI runs just
+    // after midnight. Subtracting an hour from the real clock selected yesterday.
+    let fixture_start = today
+        .and_hms_opt(12, 0, 0)
+        .unwrap()
+        .and_local_timezone(*local_now.offset())
+        .single()
+        .unwrap()
+        .timestamp_nanos_opt()
+        .unwrap();
     let mut n = 0;
     let mut rec = |actor: &str, event: Event, raw: &str, caused_by: Option<i64>| {
         n += 1;
         log.append(NewRecord {
             ts_ns: n,
-            wall_ns: now - 3_600_000_000_000 + n as i64 * 1_000_000_000,
+            wall_ns: fixture_start + n as i64 * 1_000_000_000,
             run_id: "day-1",
             actor,
             event,

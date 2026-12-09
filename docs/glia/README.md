@@ -75,3 +75,6 @@ The intended development process starts with executable checks, then uses that
 seed to build a development composition which can propose and evaluate further
 improvements. Selected reusable mechanisms can enter Common Kernel through
 focused public PRs with documentation and reproducible public checks.
+
+[How a goal becomes coding work](planning.md) walks through the first planner,
+task handoff, evaluation bindings and local steering checks.

@@ -6,6 +6,7 @@
 * [Start here: Gila](glia/start-here.md)
 * [Gila: the direction](glia/README.md)
 * [Roadmapping in Gila](glia/roadmapping.md)
+* [How a goal becomes coding work](glia/planning.md)
 * [Development journal: the interpreter](development/2026-12-08-interpreter.md)
 * [Development journal: records](development/2026-12-08-records.md)
 * [Development journal: remote execution](development/2026-12-08-modal.md)
