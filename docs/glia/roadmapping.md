@@ -25,8 +25,8 @@ execution compositions.
 The prototype's chosen autonomy policy is: the project owner approves direction;
 agents can choose and carry out substeps within that scope; changes of direction
 require an owner decision. This is a configurable development policy, not a
-universal rule imposed by the language. Automatic task decomposition is a later
-increment; the first version supplies the direction and selection mechanism.
+universal rule imposed by the language. The original roadmap slice supplies
+direction and selection; the [planner](planning.md) adds task proposals.
 
 ## What goes into a goal
 
@@ -127,10 +127,11 @@ A test changes direction during a simulated model request and verifies that its
 reply is not applied. These are reported private-build checks, not evidence of
 an autonomous planning agent or tests available in the public checkout.
 
-The coding runner still knows one fixed diagnostic task. It cannot execute an
-arbitrary new roadmap goal merely because that goal has been selected. A planner
-that creates executable substeps, broader task evaluators, persistent work claims,
-remote steering and consolidated progress remain to be built.
+The original coding integration used one fixed diagnostic task. The
+[first planner](planning.md) now supplies task definitions and named evaluators.
+Selecting a goal still does not make arbitrary requirements executable: the first
+shipped evaluator covers record diagnostics. Broader evaluation adapters,
+persistent work claims, remote steering and consolidated progress remain ahead.
 
 Natural-language scope is also not a mathematical guarantee. The current
 mechanisms enforce concrete selection, revision and task-binding checks; tests
