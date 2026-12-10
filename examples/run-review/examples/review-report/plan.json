@@ -1,0 +1,17 @@
+{
+  "format": "gila.plan/v1",
+  "selected_task": "example-report",
+  "roadmap": {
+    "goal": {
+      "title": "Explain a recorded coding attempt",
+      "objective": "Make the evidence readable for a person",
+      "scope": "Read saved inputs and write a Markdown report"
+    }
+  },
+  "tasks": [{"spec": {
+    "id": "example-report",
+    "goal": "Render a review packet",
+    "editable_files": ["planner/report.py"],
+    "required_files": ["tests/review_packet/test_report.py", "docs/task-review-packet.md"]
+  }}]
+}

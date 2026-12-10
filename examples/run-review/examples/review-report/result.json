@@ -1,0 +1,14 @@
+{
+  "status": "verified_candidate",
+  "task_id": "example-report",
+  "attempts": 2,
+  "estimated_model_usd": 0.0042,
+  "model_usage_unknown": false,
+  "model_requests": [
+    {"seconds": 4.25, "input_tokens": 1000, "output_tokens": 500, "estimated_usd": 0.0017, "finish_reason": "stop"},
+    {"seconds": 2.5, "input_tokens": 1300, "output_tokens": 700, "estimated_usd": 0.0025, "finish_reason": "stop"}
+  ],
+  "holdout": {"passed": true, "feedback": "Synthetic fixture", "checks": [{"check": "example-final", "passed": true}]},
+  "acceptance": "pending-owner-review",
+  "integration": "not-performed"
+}

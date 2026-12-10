@@ -1,0 +1,16 @@
+{
+  "behavior": "Add a standalone agent-written Python reporting example with synthetic fixtures, regression and independent tests, public walkthrough, provenance and offline CI. Evidence remains pending owner review and not integrated.",
+  "files": [
+    "examples/run-review/planner/report.py",
+    "examples/run-review/planner/__init__.py",
+    "examples/run-review/tests/review_packet/test_report.py",
+    "examples/run-review/tests/review_packet/test_contract.py",
+    ".github/workflows/run-review.yml"
+  ],
+  "docs": [
+    "docs/glia/reviewing-runs.md",
+    "docs/development/2026-12-10-run-review.md",
+    "examples/run-review/docs/task-review-packet.md"
+  ],
+  "verification": "Fourteen public-example tests passed in an isolated network-blocked Modal sandbox without a model key. Both standalone commands produced identical synthetic output. The separately extracted private CLI repair passed 13 candidate tests, four independent development cases and five final cases. Original live-run failures remain failed; see the development report for assistance and limits."
+}

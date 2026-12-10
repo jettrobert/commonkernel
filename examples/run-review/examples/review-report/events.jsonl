@@ -1,0 +1,5 @@
+{"sequence":1,"stage":"attempt_started","attempt":0}
+{"sequence":2,"stage":"development_checks_finished","passed":false,"feedback":"Synthetic first attempt omitted a required field","checks":[{"check":"example-development","passed":false}]}
+{"sequence":3,"stage":"attempt_started","attempt":1}
+{"sequence":4,"stage":"development_checks_finished","passed":true,"feedback":"","checks":[{"check":"example-development","passed":true}]}
+{"sequence":5,"stage":"holdout_finished","passed":true,"feedback":"Synthetic fixture","checks":[{"check":"example-final","passed":true}]}
