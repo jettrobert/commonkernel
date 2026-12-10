@@ -1,0 +1,25 @@
+name: Run review example
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  example:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    strategy:
+      matrix:
+        python: ['3.10', '3.14']
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Run the example's tests
+        working-directory: examples/run-review
+        run: python -m unittest discover -s tests/review_packet -p 'test_*.py'
+      - name: Render the synthetic example
+        working-directory: examples/run-review
+        run: python -m planner.report --plan examples/review-report/plan.json --run examples/review-report --output review.md

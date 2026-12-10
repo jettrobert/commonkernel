@@ -19,6 +19,8 @@
     "runtimes/*.json",
     "Cargo.toml",
     "agent/Cargo.toml",
-    "scripts/*.py"
+    "scripts/*.py",
+    "examples/run-review/**/*.py",
+    ".github/workflows/run-review.yml"
   ]
 }

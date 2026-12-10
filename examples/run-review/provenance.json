@@ -1,0 +1,19 @@
+{
+  "format": "commonkernel.example-authorship/v1",
+  "model": "deepseek-flash",
+  "source_authorship": "Model-written source, copied unchanged from reviewed candidate files.",
+  "development_assistance": [
+    "Task contract and synthetic examples",
+    "Manual review feedback and focused CLI repair task",
+    "Extraction of a complete JSON proposal before trailing protocol tags; original live run remains failed",
+    "Independent tests, isolated verification, publication packaging, CI and public walkthrough"
+  ],
+  "files": {
+    "planner/report.py": "83bdee407c91e1d761e8b48e54c04db2c4decaff312ab56733cccc71dc126419",
+    "tests/review_packet/test_report.py": "81c6c7c8e50e39e5b40a80315fbf9d5bbd0d6ff697f4fded301b7726124e9940",
+    "docs/task-review-packet.md": "c15848b0c84b526c23bc11fb87bfb05e8af0fdad47ba92fa1e6db8a6e0d4e191"
+  },
+  "runtime_status": "All original live runs retained as failed; standalone example separately verified. No autonomous end-to-end success claimed.",
+  "owner_review": "pending",
+  "integration": "not performed"
+}
